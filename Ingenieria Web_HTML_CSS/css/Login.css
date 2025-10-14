@@ -1,0 +1,136 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor principal con Grid */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+/* Panel izquierdo */
+.left-panel {
+    background-color: #0b63ff;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.2rem;
+    font-weight: 800;
+    padding: 2rem;
+}
+
+/* Panel derecho */
+.right-panel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background: linear-gradient(180deg, #f7f8fb 0%, #ffffff 100%);
+}
+
+.form-container {
+    max-width: 420px;
+    width: 100%;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.form-container h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.form-container .highlight {
+    color: #0b63ff;
+    font-weight: 700;
+}
+
+.form-container p {
+    margin-bottom: 1rem;
+    color: #555;
+}
+
+label {
+    font-size: 0.9rem;
+    color: #333;
+    display: block;
+    margin-top: 1rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 0.4rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.options {
+    display: flex;
+    justify-content: flex-end;
+    margin: 0.6rem 0 1rem;
+}
+
+.options a {
+    font-size: 0.85rem;
+    color: #0b63ff;
+    text-decoration: none;
+}
+
+button {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: #0b63ff;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 0.4rem;
+}
+
+button:hover {
+    background-color: #0851cc;
+}
+
+.signup {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.signup a {
+    color: #0b63ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Responsividad con Media Queries */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .left-panel {
+        display: none;
+    }
+
+    .right-panel {
+        padding: 1.5rem;
+    }
+
+    .form-container {
+        box-shadow: none;
+        padding: 1.2rem;
+        border-radius: 8px;
+    }
+}
